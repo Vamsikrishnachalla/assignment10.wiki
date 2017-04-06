@@ -51,3 +51,7 @@ update the existing record:
 record after being updated in mongo db:
 
 ![12](https://github.com/Vamsikrishnachalla/assignment10/blob/master/documentation/screenshots/assign9.PNG)
+
+aws deployment failed due to following error:
+
+![13](https://github.com/Vamsikrishnachalla/assignment10/blob/master/documentation/screenshots/aws.JPG)
